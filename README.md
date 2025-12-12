@@ -67,6 +67,7 @@ Open http://localhost:5173
   - App.jsx
 
 🤓 Good vs Bad Comparison
+
 ❌ Bad version
 
 Calls API on every keystroke
